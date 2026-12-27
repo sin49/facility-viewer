@@ -1,0 +1,20 @@
+{
+  "notice": "모의 데이터 (실제 설비·실시간 값 아님)",
+  "building": { "name": "샘플 시설", "width": 20, "depth": 12, "floorHeight": 4
+
+  },
+  "floors": [
+    { "id": 1, "name": "1층" },
+    { "id": 2, "name": "2층" }
+  ],
+  "equipment": [
+    { "id": "P-101", "name": "급수 펌프 A", "floor": 1, "status": "running", "position": { "x": -7, "z": -3 }, "size": { "x": 1.6, "y": 1.2, "z": 1.2 } },
+    { "id": "P-102", "name": "급수 펌프 B", "floor": 1, "status": "stopped", "position": { "x": -4, "z": -3 }, "size": { "x": 1.6, "y": 1.2, "z": 1.2 } },
+    { "id": "T-101", "name": "저수조", "floor": 1, "status": "running", "position": { "x": 5.5, "z": -2.5 }, "size": { "x": 4, "y": 2.2, "z": 3 } },
+    { "id": "E-101", "name": "수배전반", "floor": 1, "status": "fault", "position": { "x": -6, "z": 3.5 }, "size": { "x": 3, "y": 2, "z": 0.8 } },
+    { "id": "A-201", "name": "공조기 1호", "floor": 2, "status": "running", "position": { "x": -6, "z": -2.5 }, "size": { "x": 3.5, "y": 1.8, "z": 1.8 } },
+    { "id": "A-202", "name": "공조기 2호", "floor": 2, "status": "fault", "position": { "x": 0, "z": -2.5 }, "size": { "x": 3.5, "y": 1.8, "z": 1.8 } },
+    { "id": "F-201", "name": "배기 팬", "floor": 2, "status": "stopped", "position": { "x": 6.5, "z": -3 }, "size": { "x": 1.4, "y": 1.4, "z": 1.4 } },
+    { "id": "S-201", "name": "서버 랙", "floor": 2, "status": "running", "position": { "x": 5, "z": 3 }, "size": { "x": 2.4, "y": 2, "z": 1 } }
+  ]
+}
